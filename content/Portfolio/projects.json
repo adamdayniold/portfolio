@@ -20,5 +20,16 @@
     ],
     "tech": ["Kubernetes", "Helm", "Flux", "k3d", "Grafana"],
     "repo": "github.com/adamdayniold/mywebapp-k8s-helm"
+  },
+  {
+    "name": "batch-job-tracker",
+    "description": "FastAPI + PostgreSQL REST API for tracking scheduled batch job runs, with database-enforced concurrency rules.",
+    "highlights": [
+      "Partial unique index blocks duplicate concurrent runs (409), no check-then-insert race",
+      "Atomic finish via a single UPDATE, plus stale-run detection for crashed workers",
+      "Optional S3 reports and SQS failure alerts, tested against the Floci AWS emulator in CI"
+    ],
+    "tech": ["Python", "FastAPI", "PostgreSQL", "Docker", "GitHub Actions"],
+    "repo": "github.com/adamdayniold/batch-job-tracker"
   }
 ]
