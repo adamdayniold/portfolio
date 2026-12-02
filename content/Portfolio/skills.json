@@ -9,6 +9,5 @@
   "Frameworks": ["Vue.js (Nuxt)", "React", "Express (Node.js)", "Thymeleaf", "Next.js (personal projects)"],
   "DevOps (personal projects)": ["Docker", "Kubernetes", "Helm", "Flux", "GitHub Actions", "Terraform", "Ansible"],
   "Databases (personal projects)": ["MongoDB"],
-  "Mobile (side projects)": ["Ionic", "React Native", "Firebase"],
   "Spoken languages": ["Bahasa Malaysia (native)", "English (good working proficiency, MUET Band 4)"]
 }
