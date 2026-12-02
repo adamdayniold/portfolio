@@ -31,6 +31,6 @@
       "Optional S3 reports and SQS failure alerts via boto3, tested against the Floci AWS emulator"
     ],
     "tech": ["Python", "FastAPI", "PostgreSQL", "pytest", "Docker", "GitHub Actions", "boto3 (S3, SQS)"],
-    "repo": "https://github.com/adamdayniold/batch-job-tracker"
+    "repo": "github.com/adamdayniold/batch-job-tracker"
   }
 ]
