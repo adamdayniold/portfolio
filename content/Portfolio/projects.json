@@ -23,13 +23,14 @@
   },
   {
     "name": "batch-job-tracker",
-    "description": "FastAPI + PostgreSQL REST API for tracking scheduled batch job runs, with database-enforced concurrency rules.",
+    "description": "Personal project: a FastAPI + PostgreSQL REST API for tracking scheduled batch job runs, where the database itself prevents two runs of the same job from starting at once.",
     "highlights": [
-      "Partial unique index blocks duplicate concurrent runs (409), no check-then-insert race",
+      "Partial unique index blocks duplicate concurrent runs (409), so there is no check-then-insert race",
       "Atomic finish via a single UPDATE, plus stale-run detection for crashed workers",
-      "Optional S3 reports and SQS failure alerts, tested against the Floci AWS emulator in CI"
+      "Plain SQL (psycopg 3) with tests against a real PostgreSQL, run in GitHub Actions CI",
+      "Optional S3 reports and SQS failure alerts via boto3, tested against the Floci AWS emulator (not real AWS yet)"
     ],
-    "tech": ["Python", "FastAPI", "PostgreSQL", "Docker", "GitHub Actions"],
-    "repo": "github.com/adamdayniold/batch-job-tracker"
+    "tech": ["Python", "FastAPI", "PostgreSQL", "pytest", "Docker", "GitHub Actions", "boto3 (S3, SQS)"],
+    "repo": "https://github.com/adamdayniold/batch-job-tracker"
   }
 ]
