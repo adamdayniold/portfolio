@@ -28,7 +28,7 @@
       "Partial unique index blocks duplicate concurrent runs (409), so there is no check-then-insert race",
       "Atomic finish via a single UPDATE, plus stale-run detection for crashed workers",
       "Plain SQL (psycopg 3) with tests against a real PostgreSQL, run in GitHub Actions CI",
-      "Optional S3 reports and SQS failure alerts via boto3, tested against the Floci AWS emulator (not real AWS yet)"
+      "Optional S3 reports and SQS failure alerts via boto3, tested against the Floci AWS emulator"
     ],
     "tech": ["Python", "FastAPI", "PostgreSQL", "pytest", "Docker", "GitHub Actions", "boto3 (S3, SQS)"],
     "repo": "https://github.com/adamdayniold/batch-job-tracker"
