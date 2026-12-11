@@ -5,14 +5,14 @@
     "period": "December 2024 - Present",
     "summary": "Client: telecommunications provider in Japan. Moved to HCLTech with HPE's Communications Technology Group on its acquisition; same client and team.",
     "responsibilities": [
-      "Built a monthly Python batch job that cross-references MySQL billing data with LDAP subscriber records and exports a CSV of unpaid manual-billing customers whose numbers were ported out, for forced cancellation. A lock file stops overlapping runs, a check stops it regenerating the same day's list, and unit tests cover it.",
-      "Maintained and extended the existing billing reconciliation system through multiple production bug-fix releases.",
-      "Built a Perl toolkit for bulk LDAP password maintenance (mass resets, migrating stored passwords to bcrypt) from a requirements document. It generates LDIF files and rollback templates to undo the changes if a deployment is reverted; rollback was tested on a test server. Used in production.",
-      "Worked on a Perl batch job that detects mail accounts abused for spam or mass mailing through SMTP-Auth and restricts their SMTP access.",
-      "Extended a Python spam-report email service from a single discard-only report into a configurable dual-format reporter. It sends either the legacy discard-only report or a combined report with separate quarantined and discarded sections, each with its own threshold and overflow message. Added new templates, INI configuration and a large unit-test suite.",
-      "Primary engineer for the team's Perl projects. Walk teammates through each project and its tasks, and write documentation notes so they can carry on in my absence.",
-      "Take each project from a client requirements document to working code on my own, and ask the project manager when a requirement is unclear.",
-      "Manually test each project's flows against expected outcomes and document the findings in test reports using the team's template (HPE and HCLTech projects)."
+      "Built a monthly Python job that finds customers with unpaid bills whose phone numbers have moved to another carrier, and exports a list for cancelling their service. It prevents overlapping runs and regenerating an existing list, and has unit tests.",
+      "Maintained the existing billing system, with bug fixes and logic updates.",
+      "Built a Perl toolkit for bulk LDAP password maintenance: mass resets and conversion of plaintext passwords to bcrypt, with rollback support. Used in production.",
+      "Adapted an existing Perl batch job that detects and restricts mail accounts abused for spam, to run for another customer's mail system (new script variant and configuration).",
+      "Extended a Python service that emails users about mail blocked by the spam filter: added a combined quarantined-and-discarded report, new templates, configuration and unit tests.",
+      "Improved a Perl tool that moves email accounts between servers: added support for each server's own storage folder and fixed bugs.",
+      "Primary engineer for the team's Perl projects. Brief teammates on each project and its tasks, and write handover notes so work can continue when I'm away.",
+      "Test each project manually against expected outcomes and report the results in the team's test report template (HPE and HCLTech projects)."
     ],
     "techStack": ["Python", "Perl", "MySQL / MariaDB", "LDAP", "Linux", "unittest", "TAP"]
   },
@@ -25,9 +25,10 @@
       "Built, from requirement documents, the front end of a new self-service webmail settings portal (Thymeleaf, HTML, CSS, JavaScript): account overview, password change, retention periods, virus and junk mail controls, and bulk mail deletion.",
       "Connected each page to the backend APIs, added client-side form validation and displayed the backend's rejection messages.",
       "Fixed layout and error-handling bugs in an Angular 8 operations portal (PrimeNG, Bootstrap, SCSS).",
-      "Modified the user-move and recovery logic in an existing Perl mail account migration tool to meet changing client requirements."
+      "Built a Python batch job that sends SMS reminders about an enrollment deadline to eligible subscribers, with LDAP checks, quiet-hour rules and unit tests.",
+      "Updated the moving and failure-recovery steps of an existing Perl tool that moves email accounts between servers, to meet changing client requirements."
     ],
-    "techStack": ["Thymeleaf", "HTML / CSS / SCSS", "JavaScript", "Angular", "Perl", "REST APIs"]
+    "techStack": ["Thymeleaf", "HTML / CSS / SCSS", "JavaScript", "Angular", "Python", "Perl", "LDAP", "REST APIs"]
   },
   {
     "role": "Systems Engineer",
@@ -39,7 +40,6 @@
       "Built the new Angular pages the client requested: admin, listing, custom package and login integration pages.",
       "Set up Azure AD login for the application, used by two user roles: account managers and dealers.",
       "Changed code in an Express (Node.js) layer between external APIs and the product that reshapes the data to fit the product.",
-      "Set up the application in the environment used by the performance testing team.",
       "Fixed vulnerabilities found in the security team's testing and wrote reusable code.",
       "Supported the client through UAT and PVT on site, and the production deployment, including out-of-hours."
     ],
@@ -73,8 +73,7 @@
     "period": "November 2016 - April 2017",
     "location": "Kuala Lumpur",
     "responsibilities": [
-      "Maintained the front end of an online travel platform and built reusable React components.",
-      "Used Linux and Docker for local development."
+      "Maintained the front end of an online travel platform and built reusable React components."
     ],
     "techStack": ["React", "JavaScript", "Docker", "Linux", "GitLab"]
   }
