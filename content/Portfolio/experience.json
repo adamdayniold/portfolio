@@ -5,14 +5,14 @@
     "period": "December 2024 - Present",
     "summary": "Client: telecommunications provider in Japan. Moved to HCLTech with HPE's Communications Technology Group on its acquisition; same client and team.",
     "responsibilities": [
-      "Built a monthly Python job that finds customers with unpaid bills whose phone numbers have moved to another carrier, and exports a list for cancelling their service. It prevents overlapping runs and regenerating an existing list, and has unit tests.",
-      "Maintained the existing billing system, with bug fixes and logic updates.",
-      "Built a Perl toolkit for bulk LDAP password maintenance: mass resets and conversion of plaintext passwords to bcrypt, with rollback support. Used in production.",
+      "Built a Python batch job that finds customers with unpaid bills whose phone numbers have moved to another carrier, and exports a list for cancelling their service. It prevents overlapping runs and regenerating an existing list, and has unit tests.",
+      "Maintained existing billing-related batch scripts with bug fixes and logic updates.",
+      "Built a Perl toolkit for bulk LDAP password maintenance covering mass resets and plaintext-to-bcrypt conversion, with rollback support. Used in production.",
       "Adapted an existing Perl batch job that detects and restricts mail accounts abused for spam, to run for another customer's mail system (new script variant and configuration).",
       "Extended a Python service that emails users about mail blocked by the spam filter: added a combined quarantined-and-discarded report, new templates, configuration and unit tests.",
-      "Improved a Perl tool that moves email accounts between servers: added support for each server's own storage folder and fixed bugs.",
+      "Improved a Perl tool that moves email accounts between servers by adding support for each server's own storage folder and fixing bugs.",
       "Primary engineer for the team's Perl projects. Brief teammates on each project and its tasks, and write handover notes so work can continue when I'm away.",
-      "Test each project manually against expected outcomes and report the results in the team's test report template (HPE and HCLTech projects)."
+      "Tested each project manually against expected outcomes and recorded results in the team's test report template across HPE and HCLTech work."
     ],
     "techStack": ["Python", "Perl", "MySQL / MariaDB", "LDAP", "Linux", "unittest", "TAP"]
   },
@@ -35,10 +35,11 @@
     "company": "Tata Consultancy Services",
     "period": "December 2021 - September 2023",
     "location": "Kuala Lumpur",
+    "summary": "Single long-running project: customising TCS's existing enterprise portal product for a major Malaysian telecommunications provider.",
     "responsibilities": [
-      "Customised an existing enterprise portal product for a major Malaysian telecommunications provider, based on user stories.",
-      "Built the new Angular pages the client requested: admin, listing, custom package and login integration pages.",
-      "Set up Azure AD login for the application, used by two user roles: account managers and dealers.",
+      "Customised the existing product to match the client's requirements, working from user stories.",
+      "Built new Angular pages for the first release, with Azure AD sign-in.",
+      "After go-live, built additional pages for a new flow requested by the client.",
       "Changed code in an Express (Node.js) layer between external APIs and the product that reshapes the data to fit the product.",
       "Fixed vulnerabilities found in the security team's testing and wrote reusable code.",
       "Supported the client through UAT and PVT on site, and the production deployment, including out-of-hours."

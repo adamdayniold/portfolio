@@ -6,6 +6,7 @@
   "Platforms & tools": ["Linux", "Windows", "macOS", "Git", "REST APIs"],
   "Front end": ["Angular", "HTML", "CSS", "SCSS"],
   "Earlier professional use": ["Vue.js (Nuxt)", "React", "Express (Node.js)", "Thymeleaf", "Azure AD login integration (at TCS)"],
-  "Personal projects": ["Next.js", "FastAPI", "PostgreSQL", "MongoDB", "pytest", "Docker", "Kubernetes", "Helm", "Flux", "GitHub Actions", "Terraform", "Ansible"],
+  "Personal projects (apps and databases)": ["Next.js", "FastAPI", "PostgreSQL", "MongoDB", "pytest"],
+  "Personal lab (infrastructure and CI/CD)": ["Docker", "Kubernetes", "Helm", "Flux", "GitHub Actions", "Terraform", "Ansible"],
   "Spoken languages": ["Bahasa Malaysia (native)", "English (good working proficiency, MUET Band 4)"]
 }
